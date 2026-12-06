@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Runtime SQLite database
+backend/scans.db
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db

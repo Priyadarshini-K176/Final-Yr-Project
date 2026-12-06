@@ -1,0 +1,428 @@
+{
+  "selected_features": [
+    "SEND_SMS",
+    "READ_PHONE_STATE",
+    "Ljava.lang.Class.getCanonicalName",
+    "transact",
+    "chmod",
+    "TelephonyManager.getSubscriberId",
+    "attachInterface",
+    "android.os.Binder",
+    "TelephonyManager.getDeviceId",
+    "WRITE_EXTERNAL_STORAGE",
+    "Runtime.exec",
+    "INTERNET",
+    "WRITE_SMS",
+    "android.intent.action.BOOT_COMPLETED",
+    "HttpPost.init",
+    "ACCESS_COARSE_LOCATION",
+    "HttpUriRequest",
+    "Ljava.net.URLDecoder",
+    "SecretKey",
+    "WRITE_HISTORY_BOOKMARKS",
+    "MANAGE_ACCOUNTS",
+    "android.content.pm.Signature",
+    "KeySpec",
+    "/system/bin",
+    "bindService",
+    "READ_SMS",
+    "abortBroadcast",
+    "Landroid.content.Context.unregisterReceiver",
+    "Ljava.lang.Class.getMethods",
+    "HttpGet.init",
+    "WRITE_SETTINGS",
+    "TelephonyManager.getSimCountryIso",
+    "WAKE_LOCK",
+    "Ljava.lang.Class.getResource",
+    "android.intent.action.SEND",
+    "RECEIVE_SMS",
+    "remount",
+    "GET_ACCOUNTS",
+    "Ljavax.crypto.spec.SecretKeySpec",
+    "onServiceConnected"
+  ],
+  "normalized_importances": [
+    0.0962662932858735,
+    0.06858300899555685,
+    0.05517634778567186,
+    0.0549507328660453,
+    0.043035902283546444,
+    0.03853345277488257,
+    0.029182428036721417,
+    0.028945807824751556,
+    0.02891573683682049,
+    0.02805834803591387,
+    0.027591739008269958,
+    0.02758961592945428,
+    0.027356630507261285,
+    0.025753109635677427,
+    0.023998710061806736,
+    0.02190709388520375,
+    0.019921808884623003,
+    0.019821055427846908,
+    0.01945039414936639,
+    0.018069978775630866,
+    0.018036448007278078,
+    0.017423780851485892,
+    0.0173916959914607,
+    0.017380168284302833,
+    0.016623080826851554,
+    0.016275470632797003,
+    0.01584214588126733,
+    0.01550744261224986,
+    0.015420211871735246,
+    0.015372689026239745,
+    0.015355643549902489,
+    0.0153543284230919,
+    0.014890392119459377,
+    0.014474390475567528,
+    0.012628639423077506,
+    0.01247838394330891,
+    0.011970618125855922,
+    0.011910365714203305,
+    0.011483289667782543,
+    0.011072619581157893
+  ],
+  "ranking_records": [
+    {
+      "rank": 1,
+      "feature": "SEND_SMS",
+      "permutation_importance": 0.01969182863314691,
+      "permutation_std": 0.0025287939046734,
+      "normalized_importance": 0.0962662932858735,
+      "impurity_importance": 0.02075993991410055
+    },
+    {
+      "rank": 2,
+      "feature": "READ_PHONE_STATE",
+      "permutation_importance": 0.01402905226937059,
+      "permutation_std": 0.005320560102315614,
+      "normalized_importance": 0.06858300899555685,
+      "impurity_importance": 0.039802458521241084
+    },
+    {
+      "rank": 3,
+      "feature": "Ljava.lang.Class.getCanonicalName",
+      "permutation_importance": 0.011286641960668553,
+      "permutation_std": 0.0032935568230565934,
+      "normalized_importance": 0.05517634778567186,
+      "impurity_importance": 0.04224013936673293
+    },
+    {
+      "rank": 4,
+      "feature": "transact",
+      "permutation_importance": 0.01124049112029939,
+      "permutation_std": 0.003097421678022761,
+      "normalized_importance": 0.0549507328660453,
+      "impurity_importance": 0.05283603217237037
+    },
+    {
+      "rank": 5,
+      "feature": "chmod",
+      "permutation_importance": 0.00880324341900065,
+      "permutation_std": 0.0011749830002211583,
+      "normalized_importance": 0.043035902283546444,
+      "impurity_importance": 0.010499126609452404
+    },
+    {
+      "rank": 6,
+      "feature": "TelephonyManager.getSubscriberId",
+      "permutation_importance": 0.007882241257935662,
+      "permutation_std": 0.0032909844586395593,
+      "normalized_importance": 0.03853345277488257,
+      "impurity_importance": 0.021835242710485477
+    },
+    {
+      "rank": 7,
+      "feature": "attachInterface",
+      "permutation_importance": 0.005969434912090743,
+      "permutation_std": 0.002187592578462711,
+      "normalized_importance": 0.029182428036721417,
+      "impurity_importance": 0.04721348682094402
+    },
+    {
+      "rank": 8,
+      "feature": "android.os.Binder",
+      "permutation_importance": 0.005921032875342402,
+      "permutation_std": 0.0021105690798582364,
+      "normalized_importance": 0.028945807824751556,
+      "impurity_importance": 0.044994365660262436
+    },
+    {
+      "rank": 9,
+      "feature": "TelephonyManager.getDeviceId",
+      "permutation_importance": 0.005914881680350303,
+      "permutation_std": 0.005387590870029738,
+      "normalized_importance": 0.02891573683682049,
+      "impurity_importance": 0.033476443819003276
+    },
+    {
+      "rank": 10,
+      "feature": "WRITE_EXTERNAL_STORAGE",
+      "permutation_importance": 0.005739497828296347,
+      "permutation_std": 0.0013479982574198495,
+      "normalized_importance": 0.02805834803591387,
+      "impurity_importance": 0.005990712799608625
+    },
+    {
+      "rank": 11,
+      "feature": "Runtime.exec",
+      "permutation_importance": 0.0056440502453738665,
+      "permutation_std": 0.002356938491760008,
+      "normalized_importance": 0.027591739008269958,
+      "impurity_importance": 0.0074265078916387044
+    },
+    {
+      "rank": 12,
+      "feature": "INTERNET",
+      "permutation_importance": 0.005643615957288328,
+      "permutation_std": 0.0022663541135547905,
+      "normalized_importance": 0.02758961592945428,
+      "impurity_importance": 0.014240063881725235
+    },
+    {
+      "rank": 13,
+      "feature": "WRITE_SMS",
+      "permutation_importance": 0.005595957437870514,
+      "permutation_std": 0.0014774936344459136,
+      "normalized_importance": 0.027356630507261285,
+      "impurity_importance": 0.004670421199888739
+    },
+    {
+      "rank": 14,
+      "feature": "android.intent.action.BOOT_COMPLETED",
+      "permutation_importance": 0.005267947943216611,
+      "permutation_std": 0.003960812354999194,
+      "normalized_importance": 0.025753109635677427,
+      "impurity_importance": 0.009784196676832106
+    },
+    {
+      "rank": 15,
+      "feature": "HttpPost.init",
+      "permutation_importance": 0.004909075334918134,
+      "permutation_std": 0.0012493058163710337,
+      "normalized_importance": 0.023998710061806736,
+      "impurity_importance": 0.006888716920071398
+    },
+    {
+      "rank": 16,
+      "feature": "ACCESS_COARSE_LOCATION",
+      "permutation_importance": 0.004481223114684907,
+      "permutation_std": 0.0010859353282830857,
+      "normalized_importance": 0.02190709388520375,
+      "impurity_importance": 0.008430692102121358
+    },
+    {
+      "rank": 17,
+      "feature": "HttpUriRequest",
+      "permutation_importance": 0.004075121553224559,
+      "permutation_std": 0.0014434996685205822,
+      "normalized_importance": 0.019921808884623003,
+      "impurity_importance": 0.006151809214394279
+    },
+    {
+      "rank": 18,
+      "feature": "Ljava.net.URLDecoder",
+      "permutation_importance": 0.004054511849274078,
+      "permutation_std": 0.0027280643269220065,
+      "normalized_importance": 0.019821055427846908,
+      "impurity_importance": 0.015338219504817572
+    },
+    {
+      "rank": 19,
+      "feature": "SecretKey",
+      "permutation_importance": 0.003978690934936946,
+      "permutation_std": 0.0012953030125757718,
+      "normalized_importance": 0.01945039414936639,
+      "impurity_importance": 0.003919044371715477
+    },
+    {
+      "rank": 20,
+      "feature": "WRITE_HISTORY_BOOKMARKS",
+      "permutation_importance": 0.003696318963872902,
+      "permutation_std": 0.00141713617114013,
+      "normalized_importance": 0.018069978775630866,
+      "impurity_importance": 0.012382191091281006
+    },
+    {
+      "rank": 21,
+      "feature": "MANAGE_ACCOUNTS",
+      "permutation_importance": 0.003689460050728921,
+      "permutation_std": 0.0007028629828543104,
+      "normalized_importance": 0.018036448007278078,
+      "impurity_importance": 0.006769254275906517
+    },
+    {
+      "rank": 22,
+      "feature": "android.content.pm.Signature",
+      "permutation_importance": 0.0035641354305610885,
+      "permutation_std": 0.0020256190190799574,
+      "normalized_importance": 0.017423780851485892,
+      "impurity_importance": 0.020571907718638212
+    },
+    {
+      "rank": 23,
+      "feature": "KeySpec",
+      "permutation_importance": 0.0035575722863517402,
+      "permutation_std": 0.001333116410081636,
+      "normalized_importance": 0.0173916959914607,
+      "impurity_importance": 0.003992533949669415
+    },
+    {
+      "rank": 24,
+      "feature": "/system/bin",
+      "permutation_importance": 0.0035552142269922537,
+      "permutation_std": 0.0012123882189510621,
+      "normalized_importance": 0.017380168284302833,
+      "impurity_importance": 0.004321120478241561
+    },
+    {
+      "rank": 25,
+      "feature": "bindService",
+      "permutation_importance": 0.0034003475964867746,
+      "permutation_std": 0.0016124183226005364,
+      "normalized_importance": 0.016623080826851554,
+      "impurity_importance": 0.02752575565575636
+    },
+    {
+      "rank": 26,
+      "feature": "READ_SMS",
+      "permutation_importance": 0.0033292419151645493,
+      "permutation_std": 0.0023619718433744046,
+      "normalized_importance": 0.016275470632797003,
+      "impurity_importance": 0.0073757218360021365
+    },
+    {
+      "rank": 27,
+      "feature": "abortBroadcast",
+      "permutation_importance": 0.0032406028239690076,
+      "permutation_std": 0.0014171930915385653,
+      "normalized_importance": 0.01584214588126733,
+      "impurity_importance": 0.0037954196113645223
+    },
+    {
+      "rank": 28,
+      "feature": "Landroid.content.Context.unregisterReceiver",
+      "permutation_importance": 0.003172137329022884,
+      "permutation_std": 0.0017140642685213848,
+      "normalized_importance": 0.01550744261224986,
+      "impurity_importance": 0.0143954620802588
+    },
+    {
+      "rank": 29,
+      "feature": "Ljava.lang.Class.getMethods",
+      "permutation_importance": 0.0031542937751150245,
+      "permutation_std": 0.0015348847964015962,
+      "normalized_importance": 0.015420211871735246,
+      "impurity_importance": 0.01613537049766282
+    },
+    {
+      "rank": 30,
+      "feature": "HttpGet.init",
+      "permutation_importance": 0.0031445727014378865,
+      "permutation_std": 0.0026233318648762496,
+      "normalized_importance": 0.015372689026239745,
+      "impurity_importance": 0.00612506502302045
+    },
+    {
+      "rank": 31,
+      "feature": "WRITE_SETTINGS",
+      "permutation_importance": 0.003141085950389866,
+      "permutation_std": 0.0009664851461785065,
+      "normalized_importance": 0.015355643549902489,
+      "impurity_importance": 0.004168248295452624
+    },
+    {
+      "rank": 32,
+      "feature": "TelephonyManager.getSimCountryIso",
+      "permutation_importance": 0.003140816933573065,
+      "permutation_std": 0.0009561188671732993,
+      "normalized_importance": 0.0153543284230919,
+      "impurity_importance": 0.0019016345717529685
+    },
+    {
+      "rank": 33,
+      "feature": "WAKE_LOCK",
+      "permutation_importance": 0.0030459160718488308,
+      "permutation_std": 0.002402272508261951,
+      "normalized_importance": 0.014890392119459377,
+      "impurity_importance": 0.007087173802555123
+    },
+    {
+      "rank": 34,
+      "feature": "Ljava.lang.Class.getResource",
+      "permutation_importance": 0.0029608205227940943,
+      "permutation_std": 0.0015261123338076497,
+      "normalized_importance": 0.014474390475567528,
+      "impurity_importance": 0.006468529149372565
+    },
+    {
+      "rank": 35,
+      "feature": "android.intent.action.SEND",
+      "permutation_importance": 0.0025832614397082844,
+      "permutation_std": 0.0015711915386766226,
+      "normalized_importance": 0.012628639423077506,
+      "impurity_importance": 0.005820653793151089
+    },
+    {
+      "rank": 36,
+      "feature": "RECEIVE_SMS",
+      "permutation_importance": 0.0025525258098444857,
+      "permutation_std": 0.0019845582435264932,
+      "normalized_importance": 0.01247838394330891,
+      "impurity_importance": 0.010002767136793548
+    },
+    {
+      "rank": 37,
+      "feature": "remount",
+      "permutation_importance": 0.002448659366858452,
+      "permutation_std": 0.0011145771422265951,
+      "normalized_importance": 0.011970618125855922,
+      "impurity_importance": 0.0025678802360488855
+    },
+    {
+      "rank": 38,
+      "feature": "GET_ACCOUNTS",
+      "permutation_importance": 0.0024363343865927865,
+      "permutation_std": 0.001589957051842173,
+      "normalized_importance": 0.011910365714203305,
+      "impurity_importance": 0.00846868063802162
+    },
+    {
+      "rank": 39,
+      "feature": "Ljavax.crypto.spec.SecretKeySpec",
+      "permutation_importance": 0.002348973504269569,
+      "permutation_std": 0.0016263009607749015,
+      "normalized_importance": 0.011483289667782543,
+      "impurity_importance": 0.005582682573749028
+    },
+    {
+      "rank": 40,
+      "feature": "onServiceConnected",
+      "permutation_importance": 0.0022649685561767054,
+      "permutation_std": 0.0026807965171567823,
+      "normalized_importance": 0.011072619581157893,
+      "impurity_importance": 0.03470841359144741
+    }
+  ],
+  "dataset_stats": {
+    "raw_rows": 15036,
+    "invalid_rows_removed": 5,
+    "duplicates_removed": 7772,
+    "clean_rows": 7259,
+    "n_features_raw": 215,
+    "n_malware": 1719,
+    "n_benign": 5540,
+    "malware_ratio": 0.2368
+  },
+  "split_sizes": {
+    "train": 4355,
+    "val": 1452,
+    "test": 1452
+  },
+  "classifiers": [
+    "XGBoost",
+    "RandomForest",
+    "ANN"
+  ]
+}
